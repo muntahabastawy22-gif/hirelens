@@ -1,0 +1,424 @@
+skill,alias,source
+Python,Python,custom
+Java,Java,custom
+JavaScript,JavaScript,custom
+JavaScript,js,custom
+TypeScript,TypeScript,custom
+C++,C++,custom
+C++,cpp,custom
+C#,C#,custom
+C#,c sharp,custom
+R Programming,R Programming,custom
+R Programming,r language,custom
+R Programming,rstudio,custom
+C Programming,C Programming,custom
+C Programming,c language,custom
+PHP,PHP,custom
+SQL,SQL,custom
+SQL,structured query language,custom
+MySQL,MySQL,custom
+PostgreSQL,PostgreSQL,custom
+PostgreSQL,postgres,custom
+MongoDB,MongoDB,custom
+Oracle Database,Oracle Database,custom
+Oracle Database,oracle db,custom
+HTML,HTML,custom
+HTML,html5,custom
+CSS,CSS,custom
+CSS,css3,custom
+React,React,custom
+React,react.js,custom
+React,reactjs,custom
+Node.js,Node.js,custom
+Node.js,nodejs,custom
+Django,Django,custom
+Flask,Flask,custom
+Git,Git,custom
+Git,github,custom
+Git,gitlab,custom
+Linux,Linux,custom
+Linux,unix,custom
+Docker,Docker,custom
+Kubernetes,Kubernetes,custom
+Amazon Web Services,Amazon Web Services,custom
+Amazon Web Services,aws,custom
+Microsoft Azure,Microsoft Azure,custom
+Microsoft Azure,azure,custom
+Machine Learning,Machine Learning,custom
+Deep Learning,Deep Learning,custom
+Natural Language Processing,Natural Language Processing,custom
+Natural Language Processing,nlp,custom
+Data Analysis,Data Analysis,custom
+Data Analysis,data analytics,custom
+Data Visualization,Data Visualization,custom
+Tableau,Tableau,custom
+Power BI,Power BI,custom
+Power BI,powerbi,custom
+Network Administration,Network Administration,custom
+Network Administration,network administrator,custom
+Network Administration,network engineering,custom
+Network Administration,computer networking,custom
+Cybersecurity,Cybersecurity,custom
+Cybersecurity,information security,custom
+Cybersecurity,network security,custom
+Technical Support,Technical Support,custom
+Technical Support,help desk,custom
+Technical Support,helpdesk,custom
+SAP,SAP,custom
+Salesforce,Salesforce,custom
+AutoCAD,AutoCAD,custom
+SolidWorks,SolidWorks,custom
+MATLAB,MATLAB,custom
+Microsoft Excel,Microsoft Excel,custom
+Microsoft Excel,ms excel,custom
+Microsoft Excel,excel,custom
+Microsoft Word,Microsoft Word,custom
+Microsoft Word,ms word,custom
+Microsoft PowerPoint,Microsoft PowerPoint,custom
+Microsoft PowerPoint,ms powerpoint,custom
+Microsoft PowerPoint,powerpoint,custom
+Microsoft PowerPoint,power point,custom
+Microsoft Access,Microsoft Access,custom
+Microsoft Access,ms access,custom
+Microsoft Outlook,Microsoft Outlook,custom
+Microsoft Outlook,outlook,custom
+Microsoft Office,Microsoft Office,custom
+Microsoft Office,ms office,custom
+Accounting,Accounting,custom
+Bookkeeping,Bookkeeping,custom
+Accounts Payable,Accounts Payable,custom
+Accounts Payable,a/p,custom
+Accounts Receivable,Accounts Receivable,custom
+Accounts Receivable,a/r,custom
+Financial Reporting,Financial Reporting,custom
+Financial Reporting,financial statements,custom
+Financial Analysis,Financial Analysis,custom
+Budgeting,Budgeting,custom
+Budgeting,budget management,custom
+Auditing,Auditing,custom
+Auditing,audit,custom
+Payroll,Payroll,custom
+Tax Preparation,Tax Preparation,custom
+Tax Preparation,taxation,custom
+Tax Preparation,tax returns,custom
+Tax Preparation,tax compliance,custom
+Tax Preparation,tax calculations,custom
+Tax Preparation,paye,custom
+QuickBooks,QuickBooks,custom
+Xero,Xero,custom
+Daftra,Daftra,custom
+Sage Accounting,Sage Accounting,custom
+Sage Accounting,sage 50,custom
+Sage Accounting,sage accounting,custom
+Sage Accounting,sage erp,custom
+Sage Accounting,sage pastel,custom
+Tally ERP,Tally ERP,custom
+Tally ERP,tally erp,custom
+Tally ERP,tally prime,custom
+Tally ERP,tallyprime,custom
+General Ledger,General Ledger,custom
+Reconciliation,Reconciliation,custom
+Reconciliation,account reconciliation,custom
+Reconciliation,bank reconciliation,custom
+Risk Management,Risk Management,custom
+Credit Analysis,Credit Analysis,custom
+Loan Processing,Loan Processing,custom
+Project Management,Project Management,custom
+Business Development,Business Development,custom
+Sales,Sales,custom
+Sales,sales management,custom
+Customer Service,Customer Service,custom
+Customer Service,customer support,custom
+Customer Relationship Management,Customer Relationship Management,custom
+Customer Relationship Management,crm,custom
+Marketing,Marketing,custom
+Digital Marketing,Digital Marketing,custom
+Social Media Marketing,Social Media Marketing,custom
+Social Media Marketing,social media,custom
+Search Engine Optimization,Search Engine Optimization,custom
+Search Engine Optimization,seo,custom
+Content Writing,Content Writing,custom
+Content Writing,copywriting,custom
+Public Relations,Public Relations,custom
+Event Planning,Event Planning,custom
+Event Planning,event management,custom
+Market Research,Market Research,custom
+Negotiation,Negotiation,custom
+Strategic Planning,Strategic Planning,custom
+Supply Chain Management,Supply Chain Management,custom
+Supply Chain Management,supply chain,custom
+Inventory Management,Inventory Management,custom
+Inventory Management,inventory control,custom
+Call Center,Call Center,custom
+Call Center,call centre,custom
+Data Entry,Data Entry,custom
+Recruitment,Recruitment,custom
+Recruitment,recruiting,custom
+Recruitment,talent acquisition,custom
+Onboarding,Onboarding,custom
+Employee Relations,Employee Relations,custom
+Performance Management,Performance Management,custom
+Training and Development,Training and Development,custom
+HR Policies,HR Policies,custom
+Change Management,Change Management,custom
+Adobe Photoshop,Adobe Photoshop,custom
+Adobe Photoshop,photoshop,custom
+Adobe Illustrator,Adobe Illustrator,custom
+Adobe Illustrator,illustrator,custom
+Adobe InDesign,Adobe InDesign,custom
+Adobe InDesign,indesign,custom
+Adobe Premiere Pro,Adobe Premiere Pro,custom
+Adobe Premiere Pro,premiere pro,custom
+Graphic Design,Graphic Design,custom
+UI/UX Design,UI/UX Design,custom
+UI/UX Design,ux design,custom
+UI/UX Design,ui design,custom
+UI/UX Design,user experience,custom
+Video Editing,Video Editing,custom
+Photography,Photography,custom
+Fashion Design,Fashion Design,custom
+Merchandising,Merchandising,custom
+Merchandising,visual merchandising,custom
+Patient Care,Patient Care,custom
+Electronic Medical Records,Electronic Medical Records,custom
+Electronic Medical Records,emr,custom
+Electronic Medical Records,electronic health records,custom
+Electronic Medical Records,ehr,custom
+Phlebotomy,Phlebotomy,custom
+Medical Billing,Medical Billing,custom
+Nutrition,Nutrition,custom
+Personal Training,Personal Training,custom
+Curriculum Development,Curriculum Development,custom
+Curriculum Development,curriculum design,custom
+Lesson Planning,Lesson Planning,custom
+Lesson Planning,lesson plans,custom
+Lesson Planning,lesson plan,custom
+Classroom Management,Classroom Management,custom
+Differentiated Instruction,Differentiated Instruction,custom
+Special Education,Special Education,custom
+Special Education,iep,custom
+Special Education,individualized education program,custom
+Student Assessment,Student Assessment,custom
+Student Assessment,formative assessment,custom
+Student Assessment,summative assessment,custom
+Student Assessment,formative and summative assessments,custom
+STEM Education,STEM Education,custom
+STEM Education,stem curriculum,custom
+STEM Education,stem lessons,custom
+Common Core,Common Core,custom
+Tutoring,Tutoring,custom
+Early Childhood Education,Early Childhood Education,custom
+ESL Teaching,ESL Teaching,custom
+ESL Teaching,english as a second language,custom
+ESL Teaching,english language learners,custom
+ESL Teaching,tesol,custom
+ESL Teaching,tefl,custom
+Educational Technology,Educational Technology,custom
+Educational Technology,google classroom,custom
+Educational Technology,smart board,custom
+Legal Research,Legal Research,custom
+Litigation,Litigation,custom
+Contract Management,Contract Management,custom
+Contract Management,contract negotiation,custom
+Food Safety,Food Safety,custom
+Food Safety,food handling,custom
+Menu Planning,Menu Planning,custom
+Culinary Arts,Culinary Arts,custom
+Crop Management,Crop Management,custom
+Irrigation,Irrigation,custom
+Construction Management,Construction Management,custom
+Blueprint Reading,Blueprint Reading,custom
+Blueprint Reading,blueprints,custom
+Estimating,Estimating,custom
+Estimating,cost estimation,custom
+OSHA,OSHA,custom
+Automotive Repair,Automotive Repair,custom
+Aircraft Maintenance,Aircraft Maintenance,custom
+Leadership,Leadership,custom
+Leadership,team leadership,custom
+Communication,Communication,custom
+Communication,communication skills,custom
+Teamwork,Teamwork,custom
+Problem Solving,Problem Solving,custom
+Time Management,Time Management,custom
+AJAX,AJAX,onet
+Adobe Acrobat,Adobe Acrobat,onet
+Adobe Acrobat,Acrobat,onet
+Adobe After Effects,Adobe After Effects,onet
+Adobe After Effects,After Effects,onet
+Adobe Creative Cloud,Adobe Creative Cloud,onet
+Adobe Creative Cloud,Creative Cloud,onet
+Alteryx,Alteryx,onet
+Amazon DynamoDB,Amazon DynamoDB,onet
+Amazon DynamoDB,DynamoDB,onet
+Amazon Elastic Compute Cloud EC2,Amazon Elastic Compute Cloud EC2,onet
+Amazon Elastic Compute Cloud EC2,Elastic Compute Cloud EC2,onet
+Amazon Redshift,Amazon Redshift,onet
+Amazon Redshift,Redshift,onet
+Amazon Simple Storage Service S3,Amazon Simple Storage Service S3,onet
+Amazon Simple Storage Service S3,Simple Storage Service S3,onet
+Amazon Web Services AWS CloudFormation,Amazon Web Services AWS CloudFormation,onet
+Amazon Web Services AWS CloudFormation,Web Services AWS CloudFormation,onet
+Ansible,Ansible,onet
+Apache Cassandra,Apache Cassandra,onet
+Apache Cassandra,Cassandra,onet
+Apache Hadoop,Apache Hadoop,onet
+Apache Hadoop,Hadoop,onet
+Apache Hive,Apache Hive,onet
+Apache Kafka,Apache Kafka,onet
+Apache Kafka,Kafka,onet
+Apache Maven,Apache Maven,onet
+Apache Maven,Maven,onet
+Apache Spark,Apache Spark,onet
+Apache Subversion SVN,Apache Subversion SVN,onet
+Apache Subversion SVN,Subversion SVN,onet
+Apache Subversion SVN,SVN,onet
+Apache Tomcat,Apache Tomcat,onet
+Apache Tomcat,Tomcat,onet
+Apple Safari,Apple Safari,onet
+Apple iOS,Apple iOS,onet
+Apple iOS,iOS,onet
+Apple macOS,Apple macOS,onet
+Apple macOS,macOS,onet
+Asana,Asana,onet
+Atlassian Bitbucket,Atlassian Bitbucket,onet
+Atlassian Bitbucket,Bitbucket,onet
+Atlassian Confluence,Atlassian Confluence,onet
+Atlassian Confluence,Confluence,onet
+Atlassian JIRA,Atlassian JIRA,onet
+Atlassian JIRA,JIRA,onet
+Autodesk AutoCAD Civil 3D,Autodesk AutoCAD Civil 3D,onet
+Autodesk AutoCAD Civil 3D,AutoCAD Civil 3D,onet
+Autodesk Revit,Autodesk Revit,onet
+Autodesk Revit,Revit,onet
+Bash,Bash,onet
+Bentley MicroStation,Bentley MicroStation,onet
+Bootstrap,Bootstrap,onet
+Border Gateway Protocol BGP,Border Gateway Protocol BGP,onet
+Border Gateway Protocol BGP,BGP,onet
+Canva,Canva,onet
+Cisco Webex,Cisco Webex,onet
+Cisco Webex,Webex,onet
+Drupal,Drupal,onet
+ESRI ArcGIS,ESRI ArcGIS,onet
+Eclipse IDE,Eclipse IDE,onet
+Eclipse Jersey,Eclipse Jersey,onet
+Elasticsearch,Elasticsearch,onet
+Epic Systems,Epic Systems,onet
+Extensible markup language XML,Extensible markup language XML,onet
+Extensible markup language XML,XML,onet
+Facebook,Facebook,onet
+Figma,Figma,onet
+Google Analytics,Google Analytics,onet
+Google Android,Google Android,onet
+Google Android,Android,onet
+Google Angular,Google Angular,onet
+Google Angular,Angular,onet
+Google Docs,Google Docs,onet
+Google Sheets,Google Sheets,onet
+Google Workspace,Google Workspace,onet
+GraphQL,GraphQL,onet
+Henry Schein Dentrix,Henry Schein Dentrix,onet
+Hibernate ORM,Hibernate ORM,onet
+Hibernate ORM,ORM,onet
+HubSpot,HubSpot,onet
+IBM DB2,IBM DB2,onet
+IBM DB2,DB2,onet
+IBM SPSS Statistics,IBM SPSS Statistics,onet
+IBM SPSS Statistics,SPSS Statistics,onet
+IBM Terraform,IBM Terraform,onet
+IBM Terraform,Terraform,onet
+IBM WebSphere MQ,IBM WebSphere MQ,onet
+IBM WebSphere MQ,WebSphere MQ,onet
+Informatica,Informatica,onet
+JUnit,JUnit,onet
+JavaScript Object Notation JSON,JavaScript Object Notation JSON,onet
+JavaScript Object Notation JSON,JSON,onet
+Jenkins CI,Jenkins CI,onet
+Kronos Workforce Timekeeper,Kronos Workforce Timekeeper,onet
+MEDITECH,MEDITECH,onet
+Marketo Marketing Automation,Marketo Marketing Automation,onet
+Microsoft .NET Framework,Microsoft .NET Framework,onet
+Microsoft .NET Framework,.NET Framework,onet
+Microsoft ASP.NET,Microsoft ASP.NET,onet
+Microsoft ASP.NET,ASP.NET,onet
+Microsoft Active Directory,Microsoft Active Directory,onet
+Microsoft Active Directory,Active Directory,onet
+Microsoft Active Server Pages ASP,Microsoft Active Server Pages ASP,onet
+Microsoft Active Server Pages ASP,Active Server Pages ASP,onet
+Microsoft Active Server Pages ASP,ASP,onet
+Microsoft Dynamics,Microsoft Dynamics,onet
+Microsoft Edge,Microsoft Edge,onet
+Microsoft PowerShell,Microsoft PowerShell,onet
+Microsoft PowerShell,PowerShell,onet
+Microsoft Project,Microsoft Project,onet
+Microsoft SQL Server,Microsoft SQL Server,onet
+Microsoft SQL Server,SQL Server,onet
+Microsoft SQL Server Integration Services SSIS,Microsoft SQL Server Integration Services SSIS,onet
+Microsoft SQL Server Integration Services SSIS,SQL Server Integration Services SSIS,onet
+Microsoft SQL Server Integration Services SSIS,SSIS,onet
+Microsoft SQL Server Reporting Services SSRS,Microsoft SQL Server Reporting Services SSRS,onet
+Microsoft SQL Server Reporting Services SSRS,SQL Server Reporting Services SSRS,onet
+Microsoft SQL Server Reporting Services SSRS,SSRS,onet
+Microsoft SharePoint,Microsoft SharePoint,onet
+Microsoft SharePoint,SharePoint,onet
+Microsoft Team Foundation Server,Microsoft Team Foundation Server,onet
+Microsoft Team Foundation Server,Team Foundation Server,onet
+Microsoft Teams,Microsoft Teams,onet
+Microsoft Visio,Microsoft Visio,onet
+Microsoft Visio,Visio,onet
+Microsoft Visual Basic,Microsoft Visual Basic,onet
+Microsoft Visual Basic,Visual Basic,onet
+Microsoft Visual Basic for Applications VBA,Microsoft Visual Basic for Applications VBA,onet
+Microsoft Visual Basic for Applications VBA,Visual Basic for Applications VBA,onet
+Microsoft Visual Basic for Applications VBA,VBA,onet
+Microsoft Visual Studio,Microsoft Visual Studio,onet
+Microsoft Visual Studio,Visual Studio,onet
+Microsoft Windows,Microsoft Windows,onet
+Microsoft Windows Server,Microsoft Windows Server,onet
+Microsoft Windows Server,Windows Server,onet
+Mozilla Firefox,Mozilla Firefox,onet
+NoSQL,NoSQL,onet
+Oracle Cloud,Oracle Cloud,onet
+Oracle Java 2 Platform Enterprise Edition J2EE,Oracle Java 2 Platform Enterprise Edition J2EE,onet
+Oracle Java 2 Platform Enterprise Edition J2EE,Java 2 Platform Enterprise Edition J2EE,onet
+Oracle PL/SQL,Oracle PL/SQL,onet
+Oracle PL/SQL,PL/SQL,onet
+Oracle PeopleSoft,Oracle PeopleSoft,onet
+Oracle PeopleSoft,PeopleSoft,onet
+Oracle Primavera Enterprise Project Portfolio Management,Oracle Primavera Enterprise Project Portfolio Management,onet
+Oracle Primavera Enterprise Project Portfolio Management,Primavera Enterprise Project Portfolio Management,onet
+Oracle SQL Developer,Oracle SQL Developer,onet
+Oracle SQL Developer,SQL Developer,onet
+Perl,Perl,onet
+Procore,Procore,onet
+Puppet,Puppet,onet
+PyTorch,PyTorch,onet
+Red Hat Enterprise Linux,Red Hat Enterprise Linux,onet
+Red Hat OpenShift,Red Hat OpenShift,onet
+Redis,Redis,onet
+SAP Concur,SAP Concur,onet
+SAP ERP,SAP ERP,onet
+SAP ERP,ERP,onet
+SAS,SAS,onet
+Scala,Scala,onet
+Selenium,Selenium,onet
+ServiceNow,ServiceNow,onet
+Shell script,Shell script,onet
+Slack,Slack,onet
+Splunk Enterprise,Splunk Enterprise,onet
+Spring Boot,Spring Boot,onet
+Spring Framework,Spring Framework,onet
+TensorFlow,TensorFlow,onet
+Teradata Database,Teradata Database,onet
+TikTok,TikTok,onet
+Transact-SQL,Transact-SQL,onet
+Trimble SketchUp Pro,Trimble SketchUp Pro,onet
+Trimble SketchUp Pro,SketchUp Pro,onet
+UNIX Shell,UNIX Shell,onet
+Vue.js,Vue.js,onet
+WordPress,WordPress,onet
+Workday,Workday,onet
+Yardi,Yardi,onet
+Zoom,Zoom,onet
+jQuery,jQuery,onet

@@ -1,0 +1,12 @@
+A health technology organisation in Kigali is looking for a Data Analyst.
+
+Responsibilities:
+- Collect, clean and analyse data from our health programmes
+- Write SQL queries and analyse data in Python
+- Build dashboards in Power BI or Tableau for managers
+- Present findings in clear reports
+
+Requirements:
+- Bachelor's degree in Statistics, Computer Science or a related field
+- At least 2 years of experience in data analysis
+- Strong skills in SQL, Python and Microsoft Excel

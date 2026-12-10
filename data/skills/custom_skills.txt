@@ -1,0 +1,173 @@
+# My own skill list.
+# Format: one skill per line ->  Canonical Name | alias | alias
+#   - The FIRST name is the "official" name we show in the app.
+#   - The others are other ways people write the same skill in a CV.
+#   - Matching ignores upper/lower case.
+# Lines starting with # are comments and are ignored.
+# Rule: no short, ambiguous aliases (e.g. "ml", "go", "word", "access").
+# Rule: no single letters. "C" and "R" alone were mostly wrong in the corpus
+#       ("A/R" = accounts receivable, "C-level", "Class C licence"), so we use longer names.
+
+# --- Programming & data (INFORMATION-TECHNOLOGY, ENGINEERING) ---
+Python
+Java
+JavaScript | js
+TypeScript
+C++ | cpp
+C# | c sharp
+R Programming | r language | rstudio
+C Programming | c language
+PHP
+SQL | structured query language
+MySQL
+PostgreSQL | postgres
+MongoDB
+Oracle Database | oracle db
+HTML | html5
+CSS | css3
+React | react.js | reactjs
+Node.js | nodejs
+Django
+Flask
+Git | github | gitlab
+Linux | unix
+Docker
+Kubernetes
+Amazon Web Services | aws
+Microsoft Azure | azure
+Machine Learning
+Deep Learning
+Natural Language Processing | nlp
+Data Analysis | data analytics
+Data Visualization
+Tableau
+Power BI | powerbi
+Network Administration | network administrator | network engineering | computer networking
+Cybersecurity | information security | network security
+Technical Support | help desk | helpdesk
+SAP
+Salesforce
+AutoCAD
+SolidWorks
+MATLAB
+
+# --- Office tools (almost every category) ---
+Microsoft Excel | ms excel | excel
+Microsoft Word | ms word
+Microsoft PowerPoint | ms powerpoint | powerpoint | power point
+Microsoft Access | ms access
+Microsoft Outlook | outlook
+Microsoft Office | ms office
+
+# --- Finance, accounting, banking ---
+Accounting
+Bookkeeping
+Accounts Payable | a/p
+Accounts Receivable | a/r
+Financial Reporting | financial statements
+Financial Analysis
+Budgeting | budget management
+Auditing | audit
+Payroll
+Tax Preparation | taxation | tax returns | tax compliance | tax calculations | paye
+QuickBooks
+# Accounting software used in Rwanda/Africa (found testing a real CV). Bare "sage" (a herb in chef CVs)
+# and bare "tally" (a verb) are left out on purpose: only the longer names count.
+Xero
+Daftra
+Sage Accounting | sage 50 | sage accounting | sage erp | sage pastel
+Tally ERP | tally erp | tally prime | tallyprime
+General Ledger
+Reconciliation | account reconciliation | bank reconciliation
+Risk Management
+Credit Analysis
+Loan Processing
+
+# --- Business, sales, marketing, PR, BPO ---
+Project Management
+Business Development
+Sales | sales management
+Customer Service | customer support
+Customer Relationship Management | crm
+Marketing
+Digital Marketing
+Social Media Marketing | social media
+Search Engine Optimization | seo
+Content Writing | copywriting
+Public Relations
+Event Planning | event management
+Market Research
+Negotiation
+Strategic Planning
+Supply Chain Management | supply chain
+Inventory Management | inventory control
+Call Center | call centre
+Data Entry
+
+# --- HR & consulting ---
+Recruitment | recruiting | talent acquisition
+Onboarding
+Employee Relations
+Performance Management
+Training and Development
+HR Policies
+Change Management
+
+# --- Design, arts, digital media, apparel ---
+Adobe Photoshop | photoshop
+Adobe Illustrator | illustrator
+Adobe InDesign | indesign
+Adobe Premiere Pro | premiere pro
+Graphic Design
+UI/UX Design | ux design | ui design | user experience
+Video Editing
+Photography
+Fashion Design
+Merchandising | visual merchandising
+
+# --- Healthcare & fitness ---
+Patient Care
+Electronic Medical Records | emr | electronic health records | ehr
+Phlebotomy
+Medical Billing
+Nutrition
+Personal Training
+
+# --- Teaching ---
+Curriculum Development | curriculum design
+Lesson Planning | lesson plans | lesson plan
+Classroom Management
+Differentiated Instruction
+Special Education | iep | individualized education program
+Student Assessment | formative assessment | summative assessment | formative and summative assessments
+STEM Education | stem curriculum | stem lessons
+Common Core
+Tutoring
+Early Childhood Education
+ESL Teaching | english as a second language | english language learners | tesol | tefl
+Educational Technology | google classroom | smart board
+
+# --- Law ---
+Legal Research
+Litigation
+Contract Management | contract negotiation
+
+# --- Chef, agriculture, construction, automobile, aviation ---
+Food Safety | food handling
+Menu Planning
+Culinary Arts
+Crop Management
+Irrigation
+Construction Management
+Blueprint Reading | blueprints
+Estimating | cost estimation
+OSHA
+Automotive Repair
+Aircraft Maintenance
+
+# --- Soft skills (kept few: they appear in almost every CV) ---
+Leadership | team leadership
+Communication | communication skills
+Teamwork
+Problem Solving
+Time Management

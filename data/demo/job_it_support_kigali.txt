@@ -1,0 +1,16 @@
+IT Support Officer - Kigali, Rwanda
+
+Our office of 120 staff in Kigali is looking for an IT Support Officer.
+
+Responsibilities:
+- Run the help desk and give technical support to staff (computers, printers, email, Microsoft Office).
+- Install, configure and maintain the office network: switches, routers and Wi-Fi.
+- Maintain Windows and Linux servers and apply security updates.
+- Apply basic cybersecurity: antivirus, backups and user accounts.
+- Keep an inventory of IT equipment.
+
+Requirements:
+- Bachelor's degree in Information Technology, Computer Science or similar.
+- At least 2 years of experience in IT support or network administration.
+- CCNA or CompTIA certification is an advantage.
+- Good problem solving and communication skills.

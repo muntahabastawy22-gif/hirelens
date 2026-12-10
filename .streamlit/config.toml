@@ -1,0 +1,10 @@
+# Look of the app (Streamlit reads this file automatically)
+[theme]
+base = "dark"                        # dark navy page, also when the computer is in light mode
+primaryColor = "#4F8BFF"             # bright blue for buttons, sliders, ticks
+backgroundColor = "#060B1A"          # deep navy page
+secondaryBackgroundColor = "#101B36" # slightly lighter navy for inputs and boxes
+textColor = "#E6EDF7"                # soft white text
+
+[client]
+toolbarMode = "minimal"              # hide the developer "Deploy" button

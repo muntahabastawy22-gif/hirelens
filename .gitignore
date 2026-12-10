@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+data/resumes_real/
+data/corpus.csv
+data/cv_vectors.npy
+data/cv_facts.json
+.streamlit/secrets.toml
+
+# Kept off GitHub (big, personal or only for the report/slides)
+data/resumes/
+data/jobs/
+data/pitch/
+data/my_jobs/
+data/hirelens.db
+results/
+presentation/
+.claude/
